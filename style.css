@@ -1,0 +1,483 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: black;
+}
+
+.main{
+background-image: url(./bg.jpg);
+height: 80vh;
+background-repeat: no-repeat;
+/* background-size: cover; */
+background-position: center center;
+position: relative;
+background-size: max(1200px 100vw);
+}
+
+.main .box{
+    height: 80vh;
+    width: 100%;
+    background-color: black;
+    opacity: 0.44;
+    position: absolute;
+    top: 0;
+}
+nav span img{
+    position: relative;
+    z-index: 1;
+    width: 134px;
+}
+
+div button{
+    position: relative;
+    z-index: 1;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 50vw;
+    margin: auto;
+    height: 80px;
+}
+
+div .btn-1{
+    background-color: red;
+    width: 80px;
+    padding: 8px 8px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+}
+
+.heroes{
+    height: calc(100% - 80px);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    gap: 23px;
+   padding: 0 30px;
+}
+
+.larger{
+    font-size: 60px;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.smaller{
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    padding-top: 8px;
+    text-align: center;
+}
+
+.medium{
+    font-family: sans-serif;
+    font-size: 1rem;
+    font-weight: bolder;
+    line-height: 4.5;
+    text-align: center;
+}
+
+.seperation{
+    height: 7px;
+    background-color: rgb(36, 36, 36);
+}
+
+.red-btn{
+    padding: 12px 40px;
+    background-color: red;
+    color: white;
+    font-weight: bolder;
+    border: none;
+    border-radius: 2px;
+}
+
+.main input{
+    font-weight: bolder;
+    border: none;
+    border-radius: 2px;
+    padding: 12px 50px;
+    
+}
+
+.section-1{
+   padding: 40px 120px;
+
+}
+
+.trending{
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bolder;
+    font-family: sans-serif;
+}
+
+.squid-game{
+    width: 190px; 
+    height: 254px;
+    border-radius: 7px; 
+}
+
+.part1{
+    display: flex;
+    gap: 35px;
+    margin-top: 10px;
+    /* flex-direction: row; */
+}
+
+
+
+.trendings{
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bolder;
+    font-family: sans-serif;
+    padding: 40px 140px;
+}
+
+.box-1{
+    background-image: linear-gradient(blue, red);
+    height: 32vh;
+    width: 20vw;
+    border-radius: 9px;
+    margin: 15px ; 
+}
+
+.Enjoy{
+    color: white;
+    font-size: 25px;
+    font-weight: bolder;
+    font-family: sans-serif;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.Watch{
+    color: rgb(196, 194, 194);
+    font-size: 15px;
+    /* font-weight: bolder; */
+    font-family: sans-serif;
+    padding-left: 20px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.sign-in-btn{
+    padding: 8px 30px;
+    background-color: red;
+    color: white;
+    font-weight: bolder;
+    border: none;
+    border-radius: 5px;
+    margin: 20px 100px;
+}
+
+.part-2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.box-2{
+    background-image: linear-gradient(blue, red);
+    height: 32vh;
+    width: 20vw;
+    border-radius: 9px;
+    margin: 15px ; 
+}
+
+.box-3{
+    background-image: linear-gradient(blue, red);
+    height: 32vh;
+    width: 20vw;
+    border-radius: 9px;
+    margin: 15px;    
+}
+
+.Sign-in-btn{
+    padding: 8px 30px;
+    background-color: red;
+    color: white;
+    font-weight: bolder;
+    border: none;
+    border-radius: 5px;
+   margin-top: 50px;
+   margin-left: 100px;
+}
+
+.frequently{
+
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bolder;
+    font-family: sans-serif;
+    padding: 40px 140px;
+}
+
+.question-1{
+    height: 10vh;
+    width: 80%;
+    background-color: rgb(73, 71, 71);
+    margin: 20px 140px;
+}
+
+.ques-para1{
+    color: white;
+    font-weight: bolder;
+    font-family: sans-serif;
+    font-size: 25px;
+    padding: 25px 30px;
+}
+
+.ques-span1{
+    color: white;
+    font-weight: bolder;
+    font-family: sans-serif;
+    font-size: 50px;
+    padding: 10px 30px;
+}
+
+.question-1{
+    display: flex;
+    justify-content: space-between;
+}
+
+.span-1{
+    font-family: sans-serif;
+    font-size: 1rem;
+    font-weight: bolder;
+    line-height: 4.5;
+    text-align: center;
+    color: white;
+}
+
+.items{
+    margin: 10px 550px;
+}
+
+.input{
+    padding: 10px 25px;
+    font-size: 15px;
+}
+
+.red-btn-1{
+    padding: 13px 40px;
+    background-color: red;
+    color: white;
+    font-weight: bolder;
+    border: none;
+    border-radius: 2px;
+}
+
+.link-1{
+    color:  rgb(202, 197, 197);
+    font-size: 17px;
+    padding: 42px 150px;
+}
+
+.links-1{
+    display: flex;
+    flex-direction: column;
+}
+
+.link-2{
+    color:  rgb(202, 197, 197);
+    font-size: 17px;
+    padding-top: 42px;
+    padding-left: 150px;
+}
+
+.link-3{
+    color:  rgb(202, 197, 197);
+    font-size: 17px;
+    padding-top: 15px;
+    padding-left: 150px;
+}
+.link-4{
+    color:  rgb(202, 197, 197);
+    font-size: 17px;
+    padding-top: 15px;
+    padding-left: 150px;
+}
+.link-5{
+    color:  rgb(202, 197, 197);
+    font-size: 17px;
+    padding-top: 15px;
+    padding-left: 150px;
+}
+
+.links-2{
+    display: flex;
+    flex-direction: column;
+}
+
+.links-3{
+    display: flex;
+    flex-direction: column;
+}
+
+.links-4{
+    display: flex;
+    flex-direction: column;
+}
+
+.main-link{
+    display: flex;
+    justify-content: space-around;
+    padding-right: 640px;
+}
+
+.button{
+    margin-left: 150px;
+    margin-top: 30px;
+}
+
+.english{
+    padding: 6px 26px; 
+    color: white;
+    background-color: rgb(45, 44, 44);
+    font-weight: bolder;
+    border-radius: 4px;
+    border-color: white;
+}
+
+.netflix p{
+    color: rgb(202, 197, 197);
+    font-size: 14px;
+    font-family: sans-serif;
+}
+.pakistan{
+    padding-left: 156px;
+    padding-top: 30px;
+}
+
+.last p{
+    color:  rgb(202, 197, 197);
+    padding-left: 156px;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+
+
+
+@media only screen and (max-width: 1024px) {
+    nav {
+      max-width: 90vw;
+    }
+  
+    .section-1, .trendings, .frequently, .question-1 {
+      padding: 20px;
+    }
+  
+    .part1, .part-2, .main-link {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+  
+    .box-1, .box-2, .box-3 {
+      width: 80vw;
+    }
+  }
+  
+  @media only screen and (max-width: 768px) {
+    .larger {
+      font-size: 40px;
+    }
+  
+    .smaller, .medium, .span-1 {
+      font-size: 16px;
+      line-height: 2.5;
+    }
+  
+    .heroes {
+      padding: 0 10px;
+    }
+  
+    .items {
+      margin: 10px auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .red-btn-1 {
+      margin-top: 10px;
+    }
+  
+    .main-link {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 0 20px;
+    }
+  
+    .link-2, .link-3, .link-4 {
+      padding-left: 0;
+    }
+  
+    .button, .pakistan, .last p {
+      padding-left: 20px;
+    }
+  }
+  
+  @media only screen and (max-width: 480px) {
+    nav {
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+    nav span img {
+      width: 100px;
+    }
+  
+    .btn-1 {
+      width: 100px;
+      font-size: 14px;
+    }
+  
+    .red-btn, .red-btn-1, .sign-in-btn, .Sign-in-btn {
+      padding: 10px 20px;
+      font-size: 14px;
+    }
+  
+    .input, .main input {
+      width: 80vw;
+      padding: 10px;
+    }
+  
+    .squid-game {
+      width: 120px;
+      height: auto;
+    }
+  
+    .question-1 {
+      flex-direction: column;
+      height: auto;
+      padding: 10px;
+    }
+  
+    .ques-span1 {
+      font-size: 30px;
+      padding: 0;
+      text-align: right;
+    }
+  
+    .box-1, .box-2, .box-3 {
+      width: 90vw;
+      height: auto;
+      padding-bottom: 20px;
+    }
+  }
+  
+
